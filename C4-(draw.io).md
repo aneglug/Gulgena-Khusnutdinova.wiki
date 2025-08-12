@@ -1,11 +1,11 @@
 # System context
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/1%20system%20context.png)
+![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.1%20system%20context.png)
 
 # Containers
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/2%20containers.png)  
+![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.2%20containers.png)  
 
 # Components - Сервер-приложение
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/3%20components%20-%20server.png)  
+![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.3%20components%20-%20server.png)  
 
 # Components - Веб-приложение
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/3%20components%20-%20web.png)  
+![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4/4%20components%20-%20web.png)  
