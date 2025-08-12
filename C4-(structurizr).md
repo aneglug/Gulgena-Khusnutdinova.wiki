@@ -10,10 +10,10 @@
 # Components - Веб-приложение
 ![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.4%20Components%20-%20web.png)
 
-## Инструмент:  
+**Инструмент:**  
 [structurizr](https://structurizr.com/dsl)
 
-## Исходный код:
+**Исходный код:**  
 ````
 workspace {
 
