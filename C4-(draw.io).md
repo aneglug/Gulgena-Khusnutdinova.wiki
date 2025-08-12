@@ -8,4 +8,4 @@
 ![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.3%20components%20-%20server.png)  
 
 # Components - Веб-приложение
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4/4%20components%20-%20web.png)  
+![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.4%20components%20-%20web.png)  
