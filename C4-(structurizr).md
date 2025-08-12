@@ -14,7 +14,8 @@
 [structurizr](https://structurizr.com/dsl)
 
 Исходный код:
-`workspace {
+`
+workspace {
 
     model {
 
@@ -264,4 +265,5 @@
 
         theme default
     }
-}`
+}
+`
