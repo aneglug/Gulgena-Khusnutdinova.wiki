@@ -9,3 +9,6 @@
 
 # Components - Веб-приложение
 ![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/4.4%20components%20-%20web.png)  
+
+**Инструмент:**  
+[draw.io](https://app.diagrams.net/)
