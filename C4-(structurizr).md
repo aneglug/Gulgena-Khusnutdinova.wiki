@@ -1,5 +1,5 @@
 # System context
-[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.1%20SystemContext.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.1%20SystemContext.png)
+[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.1%20SystemContext.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.1%20SystemContext.png){:target="_blank"}
 
 # Containers
 [![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.2%20Containers.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.2%20Containers.png)
