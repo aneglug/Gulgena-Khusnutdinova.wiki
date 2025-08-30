@@ -2,7 +2,7 @@
 [![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.1%20SystemContext.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/5.1%20SystemContext.png)
 
 # Containers
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.2%20Containers.png)
+[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.2%20Containers.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.2%20Containers.png)
 
 # Components - Сервер-приложение
 ![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/5.3%20Components%20-%20server.png)
