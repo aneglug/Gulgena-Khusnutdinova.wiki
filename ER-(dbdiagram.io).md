@@ -1,5 +1,5 @@
 # БД TWM
-![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/blob/main/DB%20TWM.png)
+[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/DB%20TWM.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/DB%20TWM.png)
 
 **Инструмент:**  
 [dbdiagram.io](https://dbdiagram.io/d)
