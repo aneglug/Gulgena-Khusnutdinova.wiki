@@ -1,5 +1,5 @@
 # Возврат платежа
-[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/UML%20TWM%20refund.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/UML%20TWM%20refund.png)
+[![alt](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/UML%20TWM%20-%20refund.png)](https://github.com/aneglug/Gulgena-Khusnutdinova/raw/main/UML%20TWM%20-%20refund.png)
 
 **Инструмент:**  
 [PlantUML](https://www.plantuml.com)
