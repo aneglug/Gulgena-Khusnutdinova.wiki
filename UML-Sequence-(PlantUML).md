@@ -16,6 +16,7 @@ participant "API ЮКасса" as YooKassa
 
 == Инициация возврата ==
 admin -> frontend: Нажимает "Сделать возврат"
+activate admin
 activate frontend
 frontend --> admin: Показывает модальное окно
 deactivate frontend
@@ -69,6 +70,6 @@ deactivate backend
 == Отображение результатов ==
 frontend --> admin: Показывает информацию
 deactivate frontend
-
+deactivate admin
 @enduml
 ````
